@@ -1,0 +1,34 @@
+
+### 🎨 **Palette de couleurs extraite du logo :**
+
+| Couleur      | Hex       | Utilisation                                     |
+| ------------ | --------- | ----------------------------------------------- |
+| Vert foncé   | `#23432A` | Montagne, arbres – nature, aventure, robustesse |
+| Vert clair   | `#6E9C5D` | Montagne (détail) – fraîcheur, accessibilité    |
+| Orange foncé | `#D48421` | Tente – énergie, chaleur, exploration           |
+| Jaune soleil | `#F3B23C` | Soleil – dynamisme, optimisme                   |
+| Marron foncé | `#3B2E1D` | Texte et tente – stabilité, rusticité           |
+| Blanc        | `#FFFFFF` | Fond – lisibilité, modernité                    |
+
+---
+
+### ✍️ **Style de design à adopter :**
+
+1. **Style visuel global :**
+
+   * **Rustique et nature** : tons terreux, éléments illustratifs (arbres, montagnes, tentes).
+   * **Flat design** : formes simples, sans dégradés, ce qui est cohérent avec l’illustration.
+   * **Aventure / Outdoor** : parfait pour du contenu scout, randonneur ou camping.
+
+2. **Typographie conseillée :**
+
+   * **Titre (comme CAMPINOO)** : Police en **majuscules, bold**, avec contours (comme *Anton*, *Impact*, ou *Bebas Neue*).
+   * **Slogan ("ADVENTURE STARTS HERE")** : police plus fine et espacée (comme *Montserrat*, *Open Sans Condensed*, ou *Raleway*).
+
+3. **Ambiance générale à maintenir :**
+
+   * **Énergie & Nature** : utilisez le orange pour les éléments appel à l’action.
+   * **Confiance & Stabilité** : gardez le vert foncé pour les fonds ou encadrés.
+   * **Clarté & lisibilité** : texte blanc sur fond foncé ou inversement.
+
+---
